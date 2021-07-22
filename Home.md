@@ -7,5 +7,5 @@ Welcome to the Amanom wiki!
 * MVP List
 * Schema
 * Sample State
-* Frontend routes and components
-* Backend routes
+* Frontend Routes and Components
+* Backend Routes
