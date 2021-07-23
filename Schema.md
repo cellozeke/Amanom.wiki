@@ -22,6 +22,7 @@ indices on `username, email, session_token, unique: true`
 |-------------|-----------|---------------------------|
 | `id`          | integer   | not null, primary key     |
 | `name`        | string    | not null                  |
+| `description` | string    | not null                  |
 | `price`       | integer   | not null                  |
 | `rating`      | integer   |                           |
 
@@ -49,13 +50,16 @@ index on `user_id`
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `order_id`    | integer   | not null, indexed, foreign key |
+| `snack_id`    | integer   | not null, indexed, foreign key |
 | `quantity`    | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
 `order_id` references `orders`
 
-index on `order_id`
+`snack_id` references `snacks`
+
+index on `[order_id, snack_id], unique: true`
 
 ***
 
