@@ -11,6 +11,7 @@
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
+indices on `username, email, session_token, unique: true`
 
 ## `snacks`
 
@@ -43,3 +44,11 @@
 
 ## `reviews`
 
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `reviewer_id` | integer   | not null, indexed, foreign key |
+| `snack_id`    | integer   | not null, indexed, foreign key |
+| `title`       | string    | not null                       |
+| `body`        | string    | not null                       |
+| `stars`       | integer   | not null                       |
