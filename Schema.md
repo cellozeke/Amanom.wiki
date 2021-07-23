@@ -12,4 +12,12 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
+
 ## `Snacks`
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| `id`          | integer   | not null, primary key     |
+| `name`        | string    | not null, indexed, unique |
+| `price`       | integer   | not null                  |
+| `rating`      | integer   |                           |
