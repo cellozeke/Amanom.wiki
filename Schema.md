@@ -11,6 +11,7 @@
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
+
 indices on `username, email, session_token, unique: true`
 
 ## `snacks`
