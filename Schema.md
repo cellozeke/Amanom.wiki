@@ -1,6 +1,6 @@
 # Schema
 
-## `Users`
+## `users`
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -12,7 +12,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-## `Snacks`
+## `snacks`
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
@@ -21,7 +21,7 @@
 | `price`       | integer   | not null                  |
 | `rating`      | integer   |                           |
 
-## `Orders`
+## `orders`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -30,5 +30,5 @@
 | `completed`   | boolean   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
-|             |           |                                |
-|             |           |                                |
+
+## `order_items`
