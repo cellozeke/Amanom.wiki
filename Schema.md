@@ -14,6 +14,8 @@
 
 indices on `username, email, session_token, unique: true`
 
+***
+
 ## `snacks`
 
 | column name | data type | details                   |
@@ -22,6 +24,8 @@ indices on `username, email, session_token, unique: true`
 | `name`        | string    | not null                  |
 | `price`       | integer   | not null                  |
 | `rating`      | integer   |                           |
+
+***
 
 ## `orders`
 
@@ -34,7 +38,10 @@ indices on `username, email, session_token, unique: true`
 | `updated_at`  | datetime  | not null                       |
 
 `user_id` references `users`
+
 index on `user_id`
+
+***
 
 ## `order_items`
 
@@ -47,6 +54,7 @@ index on `user_id`
 | `updated_at`  | datetime  | not null                       |
 
 `order_id` references `orders`
+
 index on `order_id`
 
 ***
@@ -65,5 +73,7 @@ index on `order_id`
 | `updated_at`  | datetime  | not null                       |
 
 `reviewer_id` references `users`
+
 `snack_id` references `snacks`
+
 index on `[reviewer_id, snack_id], unique: true`
