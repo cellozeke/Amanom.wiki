@@ -32,3 +32,14 @@
 | `updated_at`  | datetime  | not null                       |
 
 ## `order_items`
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `order_id`    | integer   | not null, indexed, foreign key |
+| `quantity`    | integer   | not null                       |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+
+## `reviews`
+
