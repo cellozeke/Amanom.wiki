@@ -1,6 +1,6 @@
 # Schema
 
-## `**Users**`
+## `Users`
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
