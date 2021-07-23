@@ -5,7 +5,7 @@ Amanom, an Amazon clone, is an online shopping website that allows users to brow
 ## 1. Heroku
 * Site is hosted on Heroku
 
-## 2. Account Creation and User Authentication (3 days)
+## 2. Account Creation and Sessions (3 days)
 * Users can sign up for an account, log in, and log out
 * Alternatively, users can use a demo account
 * Site features and access are limited while logged out
