@@ -12,7 +12,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-indices on `username, email, session_token, unique: true`
+* indices on `username, email, session_token, unique: true`
 
 ***
 
@@ -38,9 +38,9 @@ indices on `username, email, session_token, unique: true`
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-`user_id` references `users`
+* `user_id` references `users`
 
-index on `user_id`
+* index on `user_id`
 
 ***
 
@@ -55,11 +55,11 @@ index on `user_id`
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-`order_id` references `orders`
+* `order_id` references `orders`
 
-`snack_id` references `snacks`
+* `snack_id` references `snacks`
 
-index on `[order_id, snack_id], unique: true`
+* index on `[order_id, snack_id], unique: true`
 
 ***
 
@@ -76,8 +76,8 @@ index on `[order_id, snack_id], unique: true`
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-`reviewer_id` references `users`
+* `reviewer_id` references `users`
 
-`snack_id` references `snacks`
+* `snack_id` references `snacks`
 
-index on `[reviewer_id, snack_id], unique: true`
+* index on `[reviewer_id, snack_id], unique: true`
