@@ -19,7 +19,6 @@
 * `GET /api/orders/:id` - returns an order
 * `POST /api/orders` - creates an order (whenever the previous order is completed)
 * `PATCH /api/orders/:id` - edits an order (completed)
-* `DELETE /api/orders/:id` - deletes an order
 
 ### `order_items`
 * `POST /api/order_items` - creates an order item
