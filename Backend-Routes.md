@@ -5,7 +5,6 @@
 
 ## API Endpoints
 ### `users`
-* `GET /api/users/:id` - returns user's order history and other information, only if id matches current user's
 * `POST /api/users` - sign up
 
 ### `session`
