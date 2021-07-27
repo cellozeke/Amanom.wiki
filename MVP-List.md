@@ -19,7 +19,7 @@ Amanom, an Amazon clone, is an online shopping website that allows users to brow
 
 ## 5. Search and Browse (4 days)
 * Users can search for snacks and sort results by price and rating
-* Users can view a specific snack (read) and read/leave reviews (create, destroy)
+* Users can view a specific snack (read) and write/edit/delete reviews (create, update, destroy)
 * Users can add snacks to their current cart order (create)
 
 ## 6. Shopping Cart (3 days)
