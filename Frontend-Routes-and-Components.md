@@ -9,12 +9,12 @@
   * `SessionForm`
 * `/profile`
   * `UserInfo`
-  * `OrderList`
-    * `OrderShow`
-      * `OrderItem`
+  * `OrderShow`
+    * `OrderItem`
 * `/cart`
   * `OrderShow`
     * `OrderItem`
 * `/snacks/:snackId`
   * `SnackShow`
     * `SnackReview`
+      * `ReviewForm`
