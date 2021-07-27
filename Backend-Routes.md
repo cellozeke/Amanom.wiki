@@ -5,7 +5,7 @@
 
 ## API Endpoints
 ### `users`
-* `GET /api/user/:id` - returns user's order history and other information, only if id matches current user's
+* `GET /api/users/:id` - returns user's order history and other information, only if id matches current user's
 * `POST /api/users` - sign up
 
 ### `session`
@@ -14,13 +14,16 @@
 
 ### `snacks`
 * `GET /api/snacks` - returns relevant snacks (filtered by `data`/`params`)
-* `GET /api/snack/:id` - returns snack
+* `GET /api/snacks/:id` - returns snack
 
 ### `orders`
-* `GET /api/orders/:id` - returns order
+* `GET /api/orders/:id` - returns an order
 * `POST /api/orders` - creates an order
-* `PATCH /api/order/:id` - edits an order
-* `DELETE /api/order/:id` - deletes an order
+* `PATCH /api/orders/:id` - edits an order (completed)
+* `DELETE /api/orders/:id` - deletes an order
 
 ### `order_items`
-* `
+* `GET /api/order_items/:id` - returns an order item
+* `POST /api/order_items` - creates an order item
+* `PATCH /api/order_items/:id` - edits an order item (quantity)
+* `DELETE /api/order_items/:id` - deletes an order item
