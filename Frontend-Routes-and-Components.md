@@ -1,4 +1,20 @@
 # Frontend Routes and Components
 
 * `/`
-  * hi
+  * `Header`
+  * `RecList`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/profile`
+  * `UserInfo`
+  * `OrderList`
+    * `OrderShow`
+      * `OrderItem`
+* `/cart`
+  * `OrderShow`
+    * `OrderItem`
+* `/snacks/:snackId`
+  * `SnackShow`
+    * `SnackReview`
