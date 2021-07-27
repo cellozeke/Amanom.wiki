@@ -115,7 +115,7 @@
     }
   },
   session: {
-    
+    currentUser: 1
   },
   errors: {
     userErrors: [],
