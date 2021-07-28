@@ -1,7 +1,7 @@
 # Frontend Routes and Components
 
 * `/`
-  * `Header`
+  * `NavBar`
   * `RecList`
 * `/login`
   * `SessionForm`
